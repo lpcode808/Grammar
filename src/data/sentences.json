@@ -1,0 +1,127 @@
+{
+  "sentences": [
+    {
+      "id": "simple-1",
+      "tier": 1,
+      "text": "Dogs bark",
+      "teaches": ["subject", "verb"],
+      "words": [
+        { "id": "dogs", "text": "Dogs", "type": "noun", "role": "subject" },
+        { "id": "bark", "text": "bark", "type": "verb", "role": "verb" }
+      ]
+    },
+    {
+      "id": "simple-2",
+      "tier": 1,
+      "text": "She laughs",
+      "teaches": ["subject", "verb"],
+      "words": [
+        { "id": "she", "text": "She", "type": "noun", "role": "subject" },
+        { "id": "laughs", "text": "laughs", "type": "verb", "role": "verb" }
+      ]
+    },
+    {
+      "id": "simple-3",
+      "tier": 1,
+      "text": "Birds fly south",
+      "teaches": ["subject", "verb", "adverb"],
+      "words": [
+        { "id": "birds", "text": "Birds", "type": "noun", "role": "subject" },
+        { "id": "fly", "text": "fly", "type": "verb", "role": "verb" },
+        { "id": "south", "text": "south", "type": "adverb", "role": "modifier", "modifies": "fly" }
+      ]
+    },
+    {
+      "id": "simple-4",
+      "tier": 1,
+      "text": "I understand grammar",
+      "teaches": ["subject", "verb", "object"],
+      "words": [
+        { "id": "i", "text": "I", "type": "noun", "role": "subject" },
+        { "id": "understand", "text": "understand", "type": "verb", "role": "verb" },
+        { "id": "grammar", "text": "grammar", "type": "noun", "role": "object" }
+      ]
+    },
+    {
+      "id": "modified-1",
+      "tier": 2,
+      "text": "The quick brown fox jumps",
+      "teaches": ["articles", "adjectives", "subject", "verb"],
+      "words": [
+        { "id": "the-1", "text": "The", "type": "article", "role": "modifier", "modifies": "fox" },
+        { "id": "quick", "text": "quick", "type": "adjective", "role": "modifier", "modifies": "fox" },
+        { "id": "brown", "text": "brown", "type": "adjective", "role": "modifier", "modifies": "fox" },
+        { "id": "fox", "text": "fox", "type": "noun", "role": "subject" },
+        { "id": "jumps", "text": "jumps", "type": "verb", "role": "verb" }
+      ]
+    },
+    {
+      "id": "modified-2",
+      "tier": 2,
+      "text": "My sister sings beautifully",
+      "teaches": ["adjectives", "subject", "verb", "adverbs"],
+      "words": [
+        { "id": "my", "text": "My", "type": "adjective", "role": "modifier", "modifies": "sister" },
+        { "id": "sister", "text": "sister", "type": "noun", "role": "subject" },
+        { "id": "sings", "text": "sings", "type": "verb", "role": "verb" },
+        { "id": "beautifully", "text": "beautifully", "type": "adverb", "role": "modifier", "modifies": "sings" }
+      ]
+    },
+    {
+      "id": "modified-3",
+      "tier": 2,
+      "text": "A small child reads quietly",
+      "teaches": ["articles", "adjectives", "subject", "verb", "adverbs"],
+      "words": [
+        { "id": "a", "text": "A", "type": "article", "role": "modifier", "modifies": "child" },
+        { "id": "small", "text": "small", "type": "adjective", "role": "modifier", "modifies": "child" },
+        { "id": "child", "text": "child", "type": "noun", "role": "subject" },
+        { "id": "reads", "text": "reads", "type": "verb", "role": "verb" },
+        { "id": "quietly", "text": "quietly", "type": "adverb", "role": "modifier", "modifies": "reads" }
+      ]
+    },
+    {
+      "id": "modified-4",
+      "tier": 2,
+      "text": "The old house stands empty",
+      "teaches": ["articles", "adjectives", "subject", "verb"],
+      "words": [
+        { "id": "the-2", "text": "The", "type": "article", "role": "modifier", "modifies": "house" },
+        { "id": "old", "text": "old", "type": "adjective", "role": "modifier", "modifies": "house" },
+        { "id": "house", "text": "house", "type": "noun", "role": "subject" },
+        { "id": "stands", "text": "stands", "type": "verb", "role": "verb" },
+        { "id": "empty", "text": "empty", "type": "adjective", "role": "modifier", "modifies": "stands" }
+      ]
+    },
+    {
+      "id": "compound-1",
+      "tier": 3,
+      "text": "The cat slept and the dog played",
+      "teaches": ["compound sentences", "conjunctions"],
+      "words": [
+        { "id": "the-3", "text": "The", "type": "article", "role": "modifier", "modifies": "cat" },
+        { "id": "cat", "text": "cat", "type": "noun", "role": "subject" },
+        { "id": "slept", "text": "slept", "type": "verb", "role": "verb" },
+        { "id": "and-1", "text": "and", "type": "conjunction", "role": "conjunction" },
+        { "id": "the-4", "text": "the", "type": "article", "role": "modifier", "modifies": "dog" },
+        { "id": "dog", "text": "dog", "type": "noun", "role": "subject2" },
+        { "id": "played", "text": "played", "type": "verb", "role": "verb2" }
+      ]
+    },
+    {
+      "id": "compound-2",
+      "tier": 3,
+      "text": "She writes stories because she loves words",
+      "teaches": ["complex sentences", "subordinating conjunctions", "object"],
+      "words": [
+        { "id": "she-1", "text": "She", "type": "noun", "role": "subject" },
+        { "id": "writes", "text": "writes", "type": "verb", "role": "verb" },
+        { "id": "stories", "text": "stories", "type": "noun", "role": "object" },
+        { "id": "because", "text": "because", "type": "conjunction", "role": "conjunction" },
+        { "id": "she-2", "text": "she", "type": "noun", "role": "subject2" },
+        { "id": "loves", "text": "loves", "type": "verb", "role": "verb2" },
+        { "id": "words", "text": "words", "type": "noun", "role": "object2" }
+      ]
+    }
+  ]
+}

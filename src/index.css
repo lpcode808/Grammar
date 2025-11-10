@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  /* Word chip styles */
+  .word-chip {
+    @apply px-4 py-2 rounded-full font-medium cursor-move shadow-sm transition-all;
+    @apply hover:shadow-md hover:-translate-y-0.5;
+  }
+
+  .word-chip.noun {
+    @apply bg-blue-100 text-blue-800 border-2 border-blue-300;
+  }
+
+  .word-chip.verb {
+    @apply bg-green-100 text-green-800 border-2 border-green-300;
+  }
+
+  .word-chip.adjective,
+  .word-chip.adverb {
+    @apply bg-purple-100 text-purple-800 border-2 border-purple-300;
+  }
+
+  .word-chip.article,
+  .word-chip.preposition,
+  .word-chip.conjunction {
+    @apply bg-gray-100 text-gray-800 border-2 border-gray-300;
+  }
+
+  /* Drop zone styles */
+  .drop-zone {
+    @apply min-h-24 p-4 rounded-lg border-2 border-dashed border-gray-300 bg-white;
+    @apply transition-colors;
+  }
+
+  .drop-zone.over {
+    @apply border-blue-500 bg-blue-50;
+  }
+
+  .drop-zone.filled {
+    @apply border-solid border-gray-400;
+  }
+
+  .drop-zone.invalid {
+    @apply animate-shake border-red-500 bg-red-50;
+  }
+}
+
+@layer utilities {
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    75% { transform: translateX(10px); }
+  }
+
+  .animate-shake {
+    animation: shake 0.3s ease-in-out;
+  }
+}
